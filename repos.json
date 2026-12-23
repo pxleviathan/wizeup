@@ -1,0 +1,24 @@
+{
+  "repos": [
+    {
+      "path": "wizeup_backend",
+      "url": "git@github.com:pxleviathan/wizeup-backend.git"
+    },
+    {
+      "path": "wizeup_admin",
+      "url": "git@github.com:wizeup-tech/wizeup-admin-panel.git"
+    },
+    {
+      "path": "wizeup_web",
+      "url": "git@github.com:wizeup-tech/wizeup_web.git"
+    },
+    {
+      "path": "wizeup_mobile",
+      "url": "git@github.com:pxleviathan/wizeup_app.git"
+    },
+    {
+      "path": "designs/wizeup-designs",
+      "url": "https://github.com/pxleviathan/wizeup-designs.git"
+    }
+  ]
+}

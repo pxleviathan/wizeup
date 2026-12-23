@@ -1,0 +1,17 @@
+# Independent sub-repositories (each manages its own .git)
+/wizeup_backend/
+/wizeup_admin/
+/wizeup_web/
+/wizeup_mobile/
+/designs/wizeup-designs/
+
+# Dependencies & local tool state
+node_modules/
+supabase/.temp/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
